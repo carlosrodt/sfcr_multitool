@@ -1,0 +1,14 @@
+/* SFCR Multitool Admin Styles */
+.wrap h1 {
+    color: #23282d;
+}
+form .regular-text {
+    width: 25em;
+}
+form .large-text {
+    width: 100%;
+    max-width: 500px;
+}
+form .description {
+    color: #646970;
+}
